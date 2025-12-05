@@ -2,7 +2,7 @@
 
 A teaching example demonstrating LLM agent orchestration patterns with Linear project management integration.
 
-**Author**: Zach Varnell  
+**Author**: Zach Varney  
 **Purpose**: Educational demonstration of agent architecture and tool calling patterns
 
 ---
