@@ -252,11 +252,11 @@ make clean      # Remove cache files
 
 ## Attribution
 
-Built by Zach Varnell as a teaching example of agent orchestration patterns.
+Built by Zach Varney as a teaching example of agent orchestration patterns.
 
 If you find these patterns useful in your work, attribution is appreciated but not required:
 ```
-Agent orchestration patterns adapted from lytho-agent-demo by Zach Varnell
+Agent orchestration patterns adapted from lytho-agent-demo by Zach Varney
 https://github.com/Varnasus/lytho-agent-demo
 ```
 
